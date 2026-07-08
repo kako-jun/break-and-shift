@@ -8,6 +8,25 @@ Dark noir investigation. Protagonist "境界ユウ" (Boundary Yū) guides the re
 
 Inspirations: detective noir fiction, deep-sea exploration UIs, academic textbook layouts.
 
+### Shared Magazine Page Format
+
+break-and-shift belongs to the shared magazine-like page format with my-font-craft, know-it-break-it, and gilga. Treat these projects as a series of web-based fashion/editorial magazine spreads rather than four separately designed websites. They should reuse nearly the same page system; only photography, accent color, and subject matter should change.
+
+- Book / fashion magazine / women's cooking or interior magazine / PDF-like page composition.
+- Design like an art director for stylish magazines such as Pen, not like a conventional website designer.
+- Dark background with thick white gothic/sans-serif display type.
+- Rectangular section headings: a square number block followed by a contrasting title rectangle.
+- Text floating over photos, diagrams, or experiment visuals.
+- Print-like page rhythm instead of stacked web cards.
+- Shared components should be reusable across the four projects: magazine section header, full-bleed photo spread, caption strip, numbered feature block.
+- Avoid parallax and fixed photo backgrounds with only text scrolling. They do not feel book-like.
+- Default behavior: photos and text scroll together as one page/spread.
+- A page break can simply be one strong photo, diagram, simulation capture, or spread.
+- Use grid compositions that place photos and text side by side with generous whitespace around the text.
+- Treat photos and diagrams as page material, not just decorative backgrounds.
+
+break-and-shift-specific variation: boundary lines, night water, dice, probability experiments, graphs, blue/silver/cyan accent colors.
+
 ## 2. Color Palette & Roles
 
 Tailwind extended palette in `tailwind.config.js`. 7 colors total.
