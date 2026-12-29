@@ -38,6 +38,7 @@ src/
 - 各ページは Layout.astro で共通装飾を巻き、React コンポーネントを `<Component client:load />` で島として埋め込む
 - ルーティングは Astro が担当、`react-router-dom` は撤去済み
 - ページ内のリンクは `import.meta.env.BASE_URL` ベース（CF Pages 配信では `/`）に解決
+- 404 は `src/pages/404.astro` → `src/react/NotFound.tsx`。Astro が `dist/404.html` を生成し、CF Pages が存在しない URL にそれを 404 として返す。NotFound はサイト全体の i18n 導入に先行して ja/en 両対応（`?lang=en|ja`、未指定時はブラウザ言語で初期選択、画面上の切替ボタンあり）。章一覧は `src/data/chapters.ts` の `titleEn` / `descriptionEn` を使う
 
 ### Experiment（旧 HSP3Dish.js 統合）
 
