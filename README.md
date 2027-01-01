@@ -1,13 +1,21 @@
 # Break and Shift
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-5fe408c6&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-5fe408c6&format=image" alt="Welcome" align="middle"></a>
 </p>
 
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/mint.webp" width="160" alt="Contributions welcome! (idle-agent-hub)"></a>
+</p>
+
 確率と割合の違いを体験するインタラクティブ学習サイト。
 
 **「確率と割合の境界線」— Borderline of Chance and Share**
+
+公式サイト: https://break-and-shift.llll-ll.com
 
 ## 特徴
 
@@ -63,6 +71,24 @@ pnpm preview    # ビルド結果をローカル確認
 - pnpm（lockfile 管理）
 - Cloudflare Pages git 連携で `break-and-shift.llll-ll.com` に自動デプロイ
 
+## ドキュメント
+
+- [docs/overview.md](docs/overview.md) — 概要
+- [docs/features.md](docs/features.md) — 機能・コンテンツ一覧
+- [docs/user-guide.md](docs/user-guide.md) — 使い方
+- [docs/platforms.md](docs/platforms.md) — 動作環境・配布
+- [docs/roadmap.md](docs/roadmap.md) — ロードマップ
+
+## コントリビューション
+
+Issue と Pull Request を歓迎します。コントリビューションは MIT ライセンスで提供されます。
+
+## 作者
+
+kako-jun — <https://llll-ll.com> / <https://github.com/kako-jun>
+
 ## ライセンス
 
-MIT
+[MIT](LICENSE)
+
+サードパーティの素材（コード・フォント・画像・データ）は、それぞれのライセンスに従います。
