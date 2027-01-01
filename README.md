@@ -1,5 +1,10 @@
 # Break and Shift
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-5fe408c6&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-5fe408c6&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 確率と割合の違いを体験するインタラクティブ学習サイト。
 
 **「確率と割合の境界線」— Borderline of Chance and Share**
